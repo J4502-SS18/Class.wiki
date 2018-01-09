@@ -220,7 +220,7 @@ The Accrediting Council on Education in Journalism and Mass Communications requi
 
 * apply current tools and technologies appropriate for the communications professions in which they work, and to understand the digital world.
 
-####Class Prerequisites
+#### Class Prerequisites
 
 You need to have taken at least one of these classes, or receive consent from the instructor:
 * 4802 (Fundamentals of Convergence)
