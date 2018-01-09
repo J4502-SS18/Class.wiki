@@ -73,8 +73,8 @@ We'll be using Slack to facilitate communication about the class, but important 
 |Feb. 26|[A7: Creative brief](https://github.com/j4502-ss18/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|50|
 |March 4|[A8: Storyboards and Mockups](https://github.com/j4502-ss18/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|75|
 |March 14|[A9: First Drafts](https://github.com/j4502-ss18/class/wiki/Assignment-%239:-First-Drafts)|75|
-|March 23|[A10: Flexbox](https://github.com/j4502-ss18/class/wiki/Assignment-%2310:-Flexbox) |50|
-|April 6|[A11: Responsive Design](https://github.com/j4502-ss18/class/wiki/Assignment-%2311:-Responsive-Design)|50|
+|March 23|[A10: Flexbox](https://github.com/j4502-ss18/class/wiki/Assignment-%2310:-Flexbox) |40|
+|April 6|[A11: Grid](https://github.com/J4502-SS18/Class/wiki/Assignment-%2311:-Grid)|60|
 |April 13|[A12: Javascript](https://github.com/j4502-ss18/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|20|
 |April 18|[A13: Second Drafts](https://github.com/j4502-ss18/class/wiki/Assignment-%2313:-Second-Drafts)|75|
 |April 23|[A14: Second Draft Critiques](https://github.com/j4502-ss18/class/wiki/Assignment-%2314:-Second-Draft-Critique)|25|
