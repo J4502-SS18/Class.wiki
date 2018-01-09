@@ -22,65 +22,65 @@ Class participation is **required** in this course. You are expected to give **c
 
 ### Communication
 
-We'll be using Slack to facilitate communication about the class, but important announcements will also be posted via email as well as on our [class Slack channel](https://j4502-ss17.slack.com). We'll use Canvas for grading, as neither this site nor Slack are FERPA-compliant. Any communication about absences, grades, etc. should be done with the course instructor via email.
+We'll be using Slack to facilitate communication about the class, but important announcements will also be posted via email as well as on our [class Slack channel](https://j4502-ss18.slack.com). We'll use Canvas for grading, as neither this site nor Slack are FERPA-compliant. Any communication about absences, grades, etc. should be done with the course instructor via email.
 
 ### Course schedule
 
 |Week|Class Dates|Topic|Due|
 |---|---|---|---|
-|1|Jan. 18|Intro to course, review syllabus and go over course expectations.|[Join Slack and Github](https://github.com/j4502-ss17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
+|1|Jan. 18|Intro to course, review syllabus and go over course expectations.|[Join Slack and Github](https://github.com/j4502-ss18/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
 |2|Jan. 23|Introduction to HTML||
-|2|Jan. 25|Github and Atom; build your first website|[First site](https://github.com/j4502-ss17/class/wiki/Assignment-%232:-Build-Your-First-Website)|
+|2|Jan. 25|Github and Atom; build your first website|[First site](https://github.com/j4502-ss18/class/wiki/Assignment-%232:-Build-Your-First-Website)|
 |3|Jan. 30|Intro to CSS; Introduce semester project options||
-|3|Feb. 1|CSS|[Styled site](https://github.com/j4502-ss17/class/wiki/Assignment-%233:-Your-first-styled-website); [Meet with group](https://github.com/j4502-ss17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|
+|3|Feb. 1|CSS|[Styled site](https://github.com/j4502-ss18/class/wiki/Assignment-%233:-Your-first-styled-website); [Meet with group](https://github.com/j4502-ss18/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|
 |4|Feb. 6|Color and Contrast||
-|4|Feb. 8|Typography|[Type and color assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%235:-Type-and-color)|
+|4|Feb. 8|Typography|[Type and color assignment](https://github.com/j4502-ss18/class/wiki/Assignment-%235:-Type-and-color)|
 |5|Feb. 13|Usability and Accessibility||
-|5|Feb. 15|Usability and Accessibility|[Usability study](https://github.com/j4502-ss17/class/wiki/Assignment-%236:-Usability-Study)|
+|5|Feb. 15|Usability and Accessibility|[Usability study](https://github.com/j4502-ss18/class/wiki/Assignment-%236:-Usability-Study)|
 |6|Feb. 20|HTML5||
-|6|Feb. 22|Mobile Considerations|[Creative Brief](https://github.com/j4502-ss17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
+|6|Feb. 22|Mobile Considerations|[Creative Brief](https://github.com/j4502-ss18/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
 |7|Feb. 27|Designing for Crisis||
-|7|March 1|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/j4502-ss17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|
+|7|March 1|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/j4502-ss18/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|
 |8|March 6|Pagination, responsive embedding||
 |8|March 8|Browser testing||
 |9|March 13|Workday for first drafts||
-|9|March 15|Present First Drafts|[First drafts](https://github.com/j4502-ss17/class/wiki/Assignment-%239:-First-Drafts)|
+|9|March 15|Present First Drafts|[First drafts](https://github.com/j4502-ss18/class/wiki/Assignment-%239:-First-Drafts)|
 |10|March 20|Intro to Flexbox||
-|10|March 22|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%2310:-Flexbox)|
+|10|March 22|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-ss18/class/wiki/Assignment-%2310:-Flexbox)|
 |N/A|March 25-April 2|Spring Break. Throw a party. :surfer:||
 |11|April 3|Responsive design and CSS media queries||
-|11|April 5|TBA|[Responsive design assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%2311:-Responsive-Design)|
+|11|April 5|TBA|[Responsive design assignment](https://github.com/j4502-ss18/class/wiki/Assignment-%2311:-Responsive-Design)|
 |12|April 10|Javascript||
-|12|April 12|jQuery|[Javascript and jQuery assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|
+|12|April 12|jQuery|[Javascript and jQuery assignment](https://github.com/j4502-ss18/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|
 |13|April 17|Work day for second drafts|
-|13|April 19|Present second drafts.|[Second drafts](https://github.com/j4502-ss17/class/wiki/Assignment-%2313:-Second-Drafts)|
-|14|April 24|Panel of journalists/alums||[Second draft critiques](https://github.com/j4502-ss17/class/wiki/Assignment-%2314:-Second-Draft-Critique)|
-|14|April 26|Data, mapping, new tools from Google news|[Data, mapping assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%2315:-Data-and-Mapping)|
+|13|April 19|Present second drafts.|[Second drafts](https://github.com/j4502-ss18/class/wiki/Assignment-%2313:-Second-Drafts)|
+|14|April 24|Panel of journalists/alums||[Second draft critiques](https://github.com/j4502-ss18/class/wiki/Assignment-%2314:-Second-Draft-Critique)|
+|14|April 26|Data, mapping, new tools from Google news|[Data, mapping assignment](https://github.com/j4502-ss18/class/wiki/Assignment-%2315:-Data-and-Mapping)|
 |15|May 1|NO CLASS||
 |15|May 3|Evaluations, workday, wrapups||
-|Final|May 11|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-ss17/class/wiki/Final-Project)|
+|Final|May 11|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-ss18/class/wiki/Final-Project)|
 
 ### Milestones and due dates
 
 |--Date--|Assignment Due by 5 p.m. (Central)|Points|
 |--------|--------------------------------------|------|
-|Jan. 20|[A1: Slack and Github](https://github.com/j4502-ss17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|10|
-|Jan. 27|[A2: Your first site](https://github.com/j4502-ss17/class/wiki/Assignment-%232:-Build-Your-First-Website)|25|
-|Feb. 3|[A3: Your first styled site](https://github.com/j4502-ss17/class/wiki/Assignment-%233:-Your-first-styled-website)|35|
-|Feb. 5|[A4: Met with group and created #Group-Channel](https://github.com/j4502-ss17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|10|
-|Feb. 10|[A5: Type and color](https://github.com/j4502-ss17/class/wiki/Assignment-%235:-Type-and-color)|40|
-|Feb. 17|[A6: Usability study](https://github.com/j4502-ss17/class/wiki/Assignment-%236:-Usability-Study)|100|
-|Feb. 27|[A7: Creative brief](https://github.com/j4502-ss17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|50|
-|March 5|[A8: Storyboards and Mockups](https://github.com/j4502-ss17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|75|
-|March 15|[A9: First Drafts](https://github.com/j4502-ss17/class/wiki/Assignment-%239:-First-Drafts)|75|
-|March 24|[A10: Flexbox](https://github.com/j4502-ss17/class/wiki/Assignment-%2310:-Flexbox) |50|
-|April 7|[A11: Responsive Design](https://github.com/j4502-ss17/class/wiki/Assignment-%2311:-Responsive-Design)|50|
-|April 14|[A12: Javascript](https://github.com/j4502-ss17/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|20|
-|April 19|[A13: Second Drafts](https://github.com/j4502-ss17/class/wiki/Assignment-%2313:-Second-Drafts)|75|
-|April 24|[A14: Second Draft Critiques](https://github.com/j4502-ss17/class/wiki/Assignment-%2314:-Second-Draft-Critique)|25|
-|April 28|[A15: Data and Mapping](https://github.com/j4502-ss17/class/wiki/Assignment-%2315:-Data-and-Mapping)|10|
-|May 11|[A16: Final Project Presentation](https://github.com/j4502-ss17/class/wiki/Final-Project)|250|
-|May 11|[Participation](https://github.com/j4502-ss17/class/wiki/Assignment-%230:-Participation)|100|
+|Jan. 20|[A1: Slack and Github](https://github.com/j4502-ss18/class/wiki/Assignment-%231:-Join-Slack-and-Github)|10|
+|Jan. 27|[A2: Your first site](https://github.com/j4502-ss18/class/wiki/Assignment-%232:-Build-Your-First-Website)|25|
+|Feb. 3|[A3: Your first styled site](https://github.com/j4502-ss18/class/wiki/Assignment-%233:-Your-first-styled-website)|35|
+|Feb. 5|[A4: Met with group and created #Group-Channel](https://github.com/j4502-ss18/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|10|
+|Feb. 10|[A5: Type and color](https://github.com/j4502-ss18/class/wiki/Assignment-%235:-Type-and-color)|40|
+|Feb. 17|[A6: Usability study](https://github.com/j4502-ss18/class/wiki/Assignment-%236:-Usability-Study)|100|
+|Feb. 27|[A7: Creative brief](https://github.com/j4502-ss18/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|50|
+|March 5|[A8: Storyboards and Mockups](https://github.com/j4502-ss18/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|75|
+|March 15|[A9: First Drafts](https://github.com/j4502-ss18/class/wiki/Assignment-%239:-First-Drafts)|75|
+|March 24|[A10: Flexbox](https://github.com/j4502-ss18/class/wiki/Assignment-%2310:-Flexbox) |50|
+|April 7|[A11: Responsive Design](https://github.com/j4502-ss18/class/wiki/Assignment-%2311:-Responsive-Design)|50|
+|April 14|[A12: Javascript](https://github.com/j4502-ss18/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|20|
+|April 19|[A13: Second Drafts](https://github.com/j4502-ss18/class/wiki/Assignment-%2313:-Second-Drafts)|75|
+|April 24|[A14: Second Draft Critiques](https://github.com/j4502-ss18/class/wiki/Assignment-%2314:-Second-Draft-Critique)|25|
+|April 28|[A15: Data and Mapping](https://github.com/j4502-ss18/class/wiki/Assignment-%2315:-Data-and-Mapping)|10|
+|May 11|[A16: Final Project Presentation](https://github.com/j4502-ss18/class/wiki/Final-Project)|250|
+|May 11|[Participation](https://github.com/j4502-ss18/class/wiki/Assignment-%230:-Participation)|100|
 
 ### Grade breakdown
 
