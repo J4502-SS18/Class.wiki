@@ -4,7 +4,7 @@ This assignment will show us that you can use Google tools to make a map and emb
 
 ### Due date
 
-This is due by 5 p.m. on Friday, April 28 
+This is due by 5 p.m. on Friday, April 27
 
 ### Points possible
 

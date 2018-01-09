@@ -3,7 +3,7 @@
 It's common in any design environment to give and get feedback, so this will give you some experience on how to write feedback for your classmates. So this assignment will give you a chance to do that. You'll need to pay attention during the presentations to write good feedback. *These assignments will be shared with the groups, so keep that in mind.*
 
 ### Due date
-This assignment is due by 5 p.m. on Monday, April 24
+This assignment is due by 5 p.m. on Monday, April 23
 
 ### Points possible
 
@@ -16,11 +16,11 @@ Rob will assign project teams to critique other teams' sites. So, once you have 
 Here are the assignments. Remember this is an individual assignment, but we're assigning who critiques who based on teams.
 
 * Bur Oak critiques Jeff City
-* Jeff City critiques MILS 
-* MILS critiques Mobility 
-* Mobility critiques MUJW 
-* MUJW critiques Reporting on Race 
-* Reporting on Race critiques Bur Oak (NOTE: Only for Reporting on Race, your deadline will be 5 pm.m Friday, April 28, due to a change in the Bur Oak project deadline.) 
+* Jeff City critiques MILS
+* MILS critiques Mobility
+* Mobility critiques MUJW
+* MUJW critiques Reporting on Race
+* Reporting on Race critiques Bur Oak (NOTE: Only for Reporting on Race, your deadline will be 5 pm.m Friday, April 28, due to a change in the Bur Oak project deadline.)
 
 Here are the class project websites:
 
