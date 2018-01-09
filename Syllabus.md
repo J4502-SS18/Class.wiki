@@ -169,7 +169,7 @@ Under MU policy, your instructor has the right to ask for your removal from the 
 #### Dishonesty and Misconduct Reporting Procedures
 MU faculty are required to report all instances of academic dishonesty or classroom misconduct to the appropriate campus officials. Allegations of classroom misconduct must be reported to MU’s Office of Student Conduct. Allegations of academic misconduct must be reported to MU's Office of the Provost.
 
-####Professional Standards and Ethics
+#### Professional Standards and Ethics
 The School of Journalism is committed to the highest standards of academic and professional ethics and expects its students to adhere to those standards. Students should be familiar with the Code of Ethics of the Society of Professional Journalists and adhere to its restrictions. Students are expected to observe strict honesty in academic programs and as representatives of school-related media. Should any student be guilty of plagiarism, falsification, misrepresentation or other forms of dishonesty in any assigned work, that student may be subject to a failing grade from the instructor and such disciplinary action as may be necessary under University regulations.
 
 #### Academic Inquiry, Course Discussion and Privacy
