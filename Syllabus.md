@@ -36,20 +36,20 @@ We'll be using Slack to facilitate communication about the class, but important 
 |4|Feb. 5|Color and Contrast||
 |4|Feb. 7|Typography|[Type and color assignment](https://github.com/j4502-ss18/class/wiki/Assignment-%235:-Type-and-color)|
 |5|Feb. 12|Usability and Accessibility||
-|5|Feb. 14|Usability and Accessibility|[Usability study](https://github.com/j4502-ss18/class/wiki/Assignment-%236:-Usability-Study)|
-|6|Feb. 19|HTML5||
-|6|Feb. 21|Mobile Considerations|[Creative Brief](https://github.com/j4502-ss18/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
-|7|Feb. 26|Basic Positioning Boot Camp (Position, Floats, Z-index)||
+|5|Feb. 14|HTML5|[Usability study](https://github.com/j4502-ss18/class/wiki/Assignment-%236:-Usability-Study)|
+|6|Feb. 19|Mobile Considerations||
+|6|Feb. 21|Basic Positioning Boot Camp, I|[Creative Brief](https://github.com/j4502-ss18/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
+|7|Feb. 26|Basic Positioning Boot Camp, II (Position, Floats, Z-index)||
 |7|Feb. 28|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/j4502-ss18/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|
 |8|March 5|Pagination, responsive embedding||
 |8|March 7|Browser testing||
 |9|March 12|Workday for first drafts||
 |9|March 14|Present First Drafts|[First drafts](https://github.com/j4502-ss18/class/wiki/Assignment-%239:-First-Drafts)|
 |10|March 19|Intro to Flexbox||
-|10|March 21|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-ss18/class/wiki/Assignment-%2310:-Flexbox)|
+|10|March 21|Flexbox and Media Queries|[Flexbox assignment](https://github.com/j4502-ss18/class/wiki/Assignment-%2310:-Flexbox)|
 |N/A|March 24-31|Spring Break. Throw a party. :surfer:||
-|11|April 2|Responsive design and CSS media queries||
-|11|April 4|TBA|[Responsive design assignment](https://github.com/j4502-ss18/class/wiki/Assignment-%2311:-Responsive-Design)|
+|11|April 2|Grid design and CSS media queries||
+|11|April 4|Advanced Grid|[Responsive design assignment](https://github.com/j4502-ss18/class/wiki/Assignment-%2311:-Responsive-Design)|
 |12|April 9|Javascript||
 |12|April 11|jQuery|[Javascript and jQuery assignment](https://github.com/j4502-ss18/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|
 |13|April 16|Work day for second drafts|
