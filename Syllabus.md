@@ -201,7 +201,7 @@ The University community welcomes intellectual diversity and respects student ri
 
 All students will have the opportunity to submit an anonymous evaluation of the instructor(s) at the end of the course.
 
-####Professional Values and Competencies:
+#### Professional Values and Competencies:
 The Accrediting Council on Education in Journalism and Mass Communications requires that, irrespective of their particular specialization, all graduates should be aware of certain core values and competencies. In this class, we will focus particularly on competencies that ensure students will be able to:
 
 * demonstrate an understanding of gender, race, ethnicity, sexual orientation and, as appropriate, other forms of diversity in domestic society in relation to mass communications;
