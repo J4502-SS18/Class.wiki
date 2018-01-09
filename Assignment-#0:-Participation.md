@@ -27,7 +27,7 @@ There are three ways you're graded on class participation in J4502/7502. These a
 
 * **Excused absences:** If you need to miss class for another class trip, a student group trip (including ROTC), an illness, an athletics commitment, a religious holiday or some other reason, Rob will need written proof of the absence. This could include a doctor's note, a note from the athletics department, a note from your professor, etc. If you have questions about this, ask us.
 
-### Class discussions 
+### Class discussions
 
 Learning how to critique work from others in a constructive way is a major part of learning how to be a designer. We will critique multimedia projects, both built by other people in the class and by people outside the class, regularly. You will need to be an active participant in the discussions and also take feedback from classmates in good faith.
 
@@ -43,7 +43,7 @@ You will be evaluated on your group work in several ways:
 
 ### Extra credit
 
-We will have two small extra credit assignments throughout the semester. They will each count for 20 points, 2 percent of your grade, and will be added to your participation grade.
+We will have three small extra credit assignments throughout the semester. You can complete all threee, but only two will count. They will each count for up to 20 points, 2 percent of your grade, and will be added to your participation grade.
 
 ### tl;dr:
 

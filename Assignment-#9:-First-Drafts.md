@@ -3,7 +3,7 @@
 This will be a live version of your site, with pages built and styles applied. It will also be the first time we get to see your sites live, and hear in class your explanations for what you've built.
 
 ### Due date
-This assignment is due by class time, 2:30 p.m. on March 15, 2017.
+This assignment is due by class time, 2:30 p.m. on March 14, 2017.
 
 ### Points possible
 
@@ -23,7 +23,7 @@ You will need:
 
 * to use only one external stylesheet for your site styles (note: you can use a secondary stylesheet if you're using a pre-made grid system or something similar, we'll go over any exceptions);
 
-* to turn in a one-page design statement about what changed between this draft and other designs; 
+* to turn in a one-page design statement about what changed between this draft and other designs;
 
 * to submit the project in the spirit of accepting thoughtful feedback.
 

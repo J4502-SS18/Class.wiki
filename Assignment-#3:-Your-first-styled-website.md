@@ -2,11 +2,11 @@
 
 This assignment will teach you how to add CSS (the stylesheet language) to your original website. By the end of this assignment, you'll have a styled version of your index.html file.
 
-Your site at this stage should be designed for mobile only. In Assignment 10, we'll use Flexbox to expand it to larger screen sizes.
+Your site at this stage should be designed for mobile only. In Assignments 10 and 11, we'll use Flexbox, and then Grid, to expand it to larger screen sizes.
 
 ### Due date
 
-This is due by 5 p.m. on Friday, Feb. 3. 
+This is due by 5 p.m. on Friday, Feb. 2. 
 
 ### Points possible
 
@@ -24,7 +24,7 @@ Style your content using CSS, in an external stylesheet. You must include:
 
 * Type: change in type: size, weight, color, alignment. You must use system fonts and define a font stack (see references on delicious to tell what's a web safe font). Define a font style for paragraphs and headings.
 
-* Links/Navigation: Display vertically on mobile. Remove default browser styles (bullets) and make sure that they can be distinguished from one another visually. 
+* Links/Navigation: Display vertically on mobile. Remove default browser styles (bullets) and make sure that they can be distinguished from one another visually.
 
 * Image: remove the border from your linked image (don’t forget this one; it doesn’t show up by default on most Mac browsers).
 

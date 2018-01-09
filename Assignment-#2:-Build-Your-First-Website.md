@@ -6,7 +6,7 @@ This is the page you'll continue to build on throughout the semester. You will s
 
 ### Due date
 
-This is due by 5 p.m. on Friday, Jan. 27.
+This is due by 5 p.m. on Friday, Jan. 26.
 
 ### Points possible
 
