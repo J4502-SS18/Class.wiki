@@ -79,8 +79,8 @@ We'll be using Slack to facilitate communication about the class, but important 
 |April 18|[A13: Second Drafts](https://github.com/j4502-ss18/class/wiki/Assignment-%2313:-Second-Drafts)|75|
 |April 23|[A14: Second Draft Critiques](https://github.com/j4502-ss18/class/wiki/Assignment-%2314:-Second-Draft-Critique)|25|
 |April 27|[A15: Data and Mapping](https://github.com/j4502-ss18/class/wiki/Assignment-%2315:-Data-and-Mapping)|10|
-|May 11|[A16: Final Project Presentation](https://github.com/j4502-ss18/class/wiki/Final-Project)|250|
-|May 11|[Participation](https://github.com/j4502-ss18/class/wiki/Assignment-%230:-Participation)|100|
+|May 7|[A16: Final Project Presentation](https://github.com/j4502-ss18/class/wiki/Final-Project)|250|
+|May 7|[Participation](https://github.com/j4502-ss18/class/wiki/Assignment-%230:-Participation)|100|
 
 ### Grade breakdown
 
