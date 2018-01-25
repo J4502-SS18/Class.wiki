@@ -9,6 +9,7 @@ By 5 p.m. Wednesday, Feb. 1, send your top three preferences ranked to Rob via S
 
 3. Bur Oak Brewing — I'm a strat-comm student looking for experience in designing sites for a wide range of audiences.
 
+Because we have 22 students in the class, three projects will have four students in the group, and two will have five. 
 
 ## Innovation in Focus 
 
