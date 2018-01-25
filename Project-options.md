@@ -20,3 +20,13 @@ The Futures Lab at RJI is going to launch a new website in the fall. In this web
 * Kat Duncan
 * duncank@rjionline.org
 * Office: 573-884-9143
+
+## Newsy student portfolio site 
+
+At Newsy, we offer a course where college students receive training that prepares them to become viable candidates for paid job openings in the organization upon completion of the semester. Part of their coursework is to prepare a portfolio of their work in the class to be presented to Newsy's hiring managers as part of a mock application and interview process. In addition to showcasing each student's work, this site should also serve as a landing page of information for prospective students who'll take the class in the future. We're envisioning this as a publicly accessible web presence that isn't part of Newsy's larger online architecture. But it should follow, or at least be inspired by, Newsy's current style and brand guidelines.
+
+*Contact:* 
+
+* Nathan Byrne
+* byrne@newsy.com
+* 816-238-4370
