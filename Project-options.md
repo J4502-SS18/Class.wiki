@@ -17,7 +17,5 @@ The Futures Lab at RJI is going to launch a new website in the fall. In this web
 *Contact:* 
 
 * Kat Duncan
-
 * duncank@rjionline.org
-
 * Office: 573-884-9143
