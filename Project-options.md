@@ -30,3 +30,12 @@ At Newsy, we offer a course where college students receive training that prepare
 * Nathan Byrne
 * byrne@newsy.com
 * 816-238-4370
+
+## Taboom media training 
+
+Taboom is a new global media training, monitoring and advocacy organization that plans to launch in May 2018. Taboom advances the human rights of vulnerable and marginalized communities by improving media coverage of the taboo topics shaping global conflicts, including LGBTQI rights, freedom of faith, women’s rights and more. Taboom’s initial focus is the coverage of LGBTQI issues in sub-Saharan Africa, especially as religion affects that coverage. Taboom builds upon existing work by the project organizers that began in 2014. Taboom’s work centers on three projects: Journalists’ training and literacies, stakeholder media engagement, and a Media Monitoring Response Coalition (MMRC). Although Taboom has a logo, display font and color palette selected, a true online branding guide is needed and most aspects of existing branding are open for review. A website is needed to build trust, show reliability and show our successes. It also needs to communicate with diverse audiences, including potential funders, existing funders, potential project partners, mass comm researchers, advocacy groups and news media. Other considerations include things such as load times, compatibility with diverse global cultures and technologies, and sensitivity toward diversity of images, etc. Although we own a URL, we do not yet have any web presence. We initially seek a home page, a page for training experience and resources, and an “about” page for mission, vision, board members, key staff, etc. We would like our home page to include a feed from social media (once established). This project is run out of the Missouri School of Journalism’s Center on Religion & the Professions.
+
+*Contact:* 
+
+* Debra L. Mason 
+* masondl@missouri.edu
