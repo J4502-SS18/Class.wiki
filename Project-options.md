@@ -39,3 +39,13 @@ Taboom is a new global media training, monitoring and advocacy organization that
 
 * Debra L. Mason 
 * masondl@missouri.edu
+
+## PRI-MO Events Agency
+ 
+The Missouri School of Journalism student-run, faculty-led PRI-MO Events Agency will be planning and executing two large public relations events this semester. Our first client is the Spirit of 76 Fireworks annual customer appreciation show for 300 VIPs to be held on April 7. Rainbow House is our second client with their Masquerade Ball hosting over 500 guests on April 21. Student agency members will be involved in the research, planning and execution of both events including event digital strategy, event production, design and décor, entertainment and vendors for participants at both events. We would like to showcase their plans, proposals and event execution for community review as well as promote the overall agency course to future strategic communication students. The site will serve as informational as well as promotional for the agency.
+ 
+*Contact:*
+ 
+*Melanie Forrest
+*forrestmd@missouri.edu
+*573-884-6707
