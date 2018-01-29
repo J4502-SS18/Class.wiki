@@ -46,6 +46,6 @@ The Missouri School of Journalism student-run, faculty-led PRI-MO Events Agency 
  
 *Contact:*
  
-*Melanie Forrest
-*forrestmd@missouri.edu
-*573-884-6707
+* Melanie Forrest
+* forrestmd@missouri.edu
+* 573-884-6707
