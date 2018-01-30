@@ -11,6 +11,20 @@ By 5 p.m. Thursday, Feb. 1, send your top three preferences ranked to Rob via Sl
 
 Because we have 22 students in the class, three projects will have four students in the group, and two will have five. 
 
+## Push mobile app project 
+
+Push is an open source, fully featured mobile app ecosystem for small and medium sized newsrooms across the world. Normally, for organizations that want an app, the expected costs can come in at $20k - $50k / platform and take months to get built. Push can cut this down to a few hours and allows a newsroom, with minimal investment, get fully white-labeled iOS and Android apps up and running. Instead of hiring a full team and taking months, it can take one developer, saving money and effort from everyone involved.
+
+This simplicity for the end user comes at a cost of work for the maintainers (me). Automation means developing fully features apps in the first place and then making those features even more customizable. 
+
+With a large customer base of newsrooms already in place I need a page that appeals to both developers and editors, the former to join the cause and build features, and the latter to use the project in their own newsrooms.
+
+*Contact:* 
+
+* Christopher Guess
+* guessc@missouri.edu
+* US/WhatsApp/Signal: +1 262.893.1037
+
 ## Innovation in Focus 
 
 The Futures Lab at RJI is going to launch a new website in the fall. In this website we would like a dedicated space for our new video series, Innovation in Focus, which launched in January of 2018. This video series explores different technology, tools and methods of storytelling for journalism. As an example, we tested 360 video to see if journalists could tell a narrative story with a basic 360 camera. Then we interviewed experts and explained the pros/cons of taking on this kind of video project. In future segments we will be exploring building a fact checking widget, drone use, mobile editing, new tools for live broadcasting and more. We would like our new space to have a dedicated video player where viewers can explore our series and would like the design to work with our logo (attached) and fit the mission of exploring emerging technology for the benefit of the journalism industry. 
