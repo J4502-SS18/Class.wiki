@@ -38,8 +38,8 @@ We'll be using Slack to facilitate communication about the class, but important 
 |5|Feb. 12|Usability and Accessibility||
 |5|Feb. 14|HTML5|[Usability study](https://github.com/j4502-ss18/class/wiki/Assignment-%236:-Usability-Study)|
 |6|Feb. 19|Mobile Considerations||
-|6|Feb. 21|Basic Positioning Boot Camp, I|[Creative Brief](https://github.com/j4502-ss18/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
-|7|Feb. 26|Basic Positioning Boot Camp, II (Position, Floats, Z-index)||
+|6|Feb. 21|Basic Positioning Boot Camp|[Creative Brief](https://github.com/j4502-ss18/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
+|7|Feb. 26|No class||
 |7|Feb. 28|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/j4502-ss18/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|
 |8|March 5|Pagination, responsive embedding||
 |8|March 7|Browser testing||
