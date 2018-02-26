@@ -2,7 +2,7 @@
 
 This assignment will move you closer to your first draft of your site, as you'll use your creative brief as direction to create a comprehensive set of storyboards and designed mockups for your site. **These should cover both mobile (phone) and desktop designs.**
 
-Note that you have two grades for this assignment: one (50 points) for turning it in; one (25 points) for meeting with Rob to go over your storyboards (week of March 6).
+Note that you have two grades for this assignment: one (50 points) for turning it in; one (25 points) for meeting with Rob to go over your storyboards (week of March 5).
 
 ### Due date
 
