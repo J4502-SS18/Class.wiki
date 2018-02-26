@@ -64,6 +64,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Dive Into HTML5](http://diveintohtml5.info)
 
 ## CSS References
+- [Resilient CSS](https://www.youtube.com/watch?v=u00FY9vADfQ&feature=youtu.be)
 - [Learn Layout](http://learnlayout.com)
 - [CSS Font Sizing](http://bitsofco.de/css-font-sizing/)
 - [CSS Validator](https://jigsaw.w3.org/css-validator/)
