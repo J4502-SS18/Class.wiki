@@ -41,7 +41,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |6|Feb. 21|Basic Positioning Boot Camp|[Creative Brief](https://github.com/j4502-ss18/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
 |7|Feb. 26|No class||
 |7|Feb. 28|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/j4502-ss18/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|
-|8|March 5|UX presentation (outside guest)||
+|8|March 5|UX presentation (outside guest); Designing for Kindness||
 |8|March 7|Pagination, Browser testing||
 |9|March 12|Workday for first drafts||
 |9|March 14|Present First Drafts|[First drafts](https://github.com/j4502-ss18/class/wiki/Assignment-%239:-First-Drafts)|
