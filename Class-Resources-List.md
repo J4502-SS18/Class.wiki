@@ -185,6 +185,9 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [The Data Visualization Catalogue](http://www.datavizcatalogue.com/index.html)
 - [Ann K. Emery's Chart Choosing Tool](http://annkemery.com/essentials/)
 
+## Service Workers 
+- [Minimal Viable Service Worker](https://adactio.com/journal/13540)
+
 ## Embedding Youtube and Twitter 
 
 - [Fluid Width Video](https://css-tricks.com/NetMag/FluidWidthVideo/Article-FluidWidthVideo.php)
