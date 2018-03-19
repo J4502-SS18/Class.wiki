@@ -49,7 +49,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |10|March 21|Flexbox and Media Queries|[Flexbox assignment](https://github.com/j4502-ss18/class/wiki/Assignment-%2310:-Flexbox)|
 |N/A|March 24-31|Spring Break. Throw a party. :surfer:||
 |11|April 2|Grid design and CSS media queries||
-|11|April 4|Advanced Grid|[Responsive design assignment](https://github.com/j4502-ss18/class/wiki/Assignment-%2311:-Responsive-Design)|
+|11|April 4|Advanced Grid|[Responsive design assignment](https://github.com/J4502-SS18/Class/wiki/Assignment-%2311:-Grid)|
 |12|April 9|Javascript||
 |12|April 11|jQuery|[Javascript and jQuery assignment](https://github.com/j4502-ss18/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|
 |13|April 16|Work day for second drafts|
