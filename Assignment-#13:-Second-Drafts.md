@@ -21,7 +21,7 @@ You will need:
 
 * to make sure this works well on mobile **and** desktop sites;
 
-* to use only one external stylesheet for your site styles (note: you can use a secondary stylesheet if you're using a pre-made grid system or something similar, we'll go over any exceptions);
+* to use only one external stylesheet for your site styles (note: you can use a secondary stylesheet if you're using Google Fonts or something similar);
 
 * to submit the project in the spirit of accepting thoughtful feedback.
 
@@ -33,7 +33,7 @@ You will *not* need:
 
 ### What to turn in
 
-A home page, an index page (which could also be the home page), and one type of each page you're building. In other words, if there is a type of page that's used frequently, you only need to build one of them; but, you need to build an example of each different type of page your site will have. If you're confused about what to build, talk to Elizabeth and Rob.
+A home page, an index page (which could also be the home page), and one type of each page you're building. In other words, if there is a type of page that's used frequently, you only need to build one of them; but, you need to build an example of each different type of page your site will have. If you're confused about what to build, talk to Rob.
 
 Push your pages to Github Pages. Whatever you push, you should be ready to present in class. You'll present your designs in whatever section you happen to be in.
 
