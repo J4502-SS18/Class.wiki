@@ -130,6 +130,9 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 ## Browser Testing 
 - [Can I Use _____?](https://caniuse.com/#)
 
+## Miscellaneous CSS Hacks 
+[Quick Reminder that Details/Summary is the Easiest Way Ever to Make an Accordion](https://css-tricks.com/quick-reminder-that-details-summary-is-the-easiest-way-ever-to-make-an-accordion/)
+
 ## Content Blocking
 - [Content Blocking Primer](http://meyerweb.com/eric/thoughts/2015/09/19/content-blocking-primer/)
 - [Tab Closed, Didn't Read](http://tabcloseddidntread.com)
