@@ -26,7 +26,7 @@ Your site should have:
 
 **Note:** you don't actually have to use the hamburger icon if you don't want to; you can use "menu" or some other similar word.
 
-###Grading:
+### Grading:
 
 All required content there (5 points)
 
@@ -34,7 +34,7 @@ Coded correctly — use of JS or jQuery to accomplish the tasks listed above (15
 
 Total: 20 points
 
-###Turning it in
+### Turning it in
 
 Send your link from Github Pages to Rob via DM on Slack.
 
