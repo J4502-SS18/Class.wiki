@@ -10,17 +10,15 @@ Hi all, there's an opportunity for you to earn some extra credit points by atten
 
 **This is one of three extra credit assignments we'll offer this semester.** You can earn credit for two of the three, for 40 points total (4 percent of your semester grade). 
 
-The training will cover: 
+UPDATE: Here are the details: 
 
-* An overview of Google tools for journalism
+9 a.m. to 10 a.m.: Google basics: Image search-verification, Google Trends, Google Scholar, Google Public Data Explorer, Google TestMySite, AutoDraw.com and other AI tools. Google Streetview and other good VR tools.
+ 
+10:15-11:30 p.m.: Data viz tools: Google Fusion Tables, Google MyMaps, data scraping with Google Sheets and Tabula, CartoDB.com and other mapping tools, examples.
 
-* Google Maps/Google Earth
+11:45-1 p.m.: Google Earth Pro, Google Earth Timelapse, Google Earth (browser), fact-checking with Google Earth. Google Streetview and Cardboard App. Mobile apps.
 
-* Google Trends/Google Public Data Explorer
-
-* A little on Google Fusion
-
-Location TBA. 
+All sessions in RJI 100 (Palmer Room/The Fishbowl). 
 
 **tl;dr:**
 
