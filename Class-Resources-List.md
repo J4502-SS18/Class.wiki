@@ -13,6 +13,7 @@ Here you'll find a list of class resources that will help you through various as
 - [The Long Web](http://aneventapart.com/news/post/the-long-web-by-jeremy-keith-an-event-apart-video)
 - [What Comes Next is the Future](https://vimeo.com/177267839)
 - [What We Get Wrong About Technology](http://timharford.com/2017/08/what-we-get-wrong-about-technology/)
+- [12 Things Everyone Should Understand about Tech](https://anildash.com/2018/04/07/12-things-everyone-should-understand-about-tech/)
 - [Sarah Parmenter for coders, designers and really anyone with dreams in general.](https://www.youtube.com/watch?v=kf5MF38XgqY&t=)
 - [The Missing Building Blocks of the Web](https://medium.com/@anildash/the-missing-building-blocks-of-the-web-3fa490ae5cbc)
 
