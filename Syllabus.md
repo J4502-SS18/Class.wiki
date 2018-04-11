@@ -8,7 +8,7 @@ Section 1: 2:30-3:45 p.m. Monday/Wednesday, 214 Lee Hills Hall
 
 **Rob Weir**
 
-Office: 207 Lee Hills Hall
+Office: 206 Lee Hills Hall
 
 Office phone: 573-882-5057
 
