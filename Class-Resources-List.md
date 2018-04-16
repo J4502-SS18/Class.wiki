@@ -78,6 +78,9 @@ Here you'll find a list of class resources that will help you through various as
 - [Backgrounds](https://www.w3schools.com/css/css_background.asp)
 - [Transparent Backgrounds](https://css-tricks.com/snippets/css/transparent-background-images/)
 
+## Miscellaneous CSS Hacks 
+[Quick Reminder that Details/Summary is the Easiest Way Ever to Make an Accordion](https://css-tricks.com/quick-reminder-that-details-summary-is-the-easiest-way-ever-to-make-an-accordion/)
+
 ## Grid (Background) References
 - [CSS Grid Builder](http://zurb.com/playground/css-grid-builder)
 - [Grid Calculator](http://gridcalculator.dk/)
@@ -131,9 +134,6 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 
 ## Browser Testing 
 - [Can I Use _____?](https://caniuse.com/#)
-
-## Miscellaneous CSS Hacks 
-[Quick Reminder that Details/Summary is the Easiest Way Ever to Make an Accordion](https://css-tricks.com/quick-reminder-that-details-summary-is-the-easiest-way-ever-to-make-an-accordion/)
 
 ## Content Blocking
 - [Content Blocking Primer](http://meyerweb.com/eric/thoughts/2015/09/19/content-blocking-primer/)
