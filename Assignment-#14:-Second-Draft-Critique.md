@@ -23,18 +23,15 @@ Here are the assignments. Remember this is an individual assignment, but we're a
 
 Here are the class project websites:
 
-https://j4502-ss17.github.io/jeffcity/
+https://j4502-ss18.github.io/Taboom-Group/
 
-https://j4502-ss17.github.io/Mobility-Worldwide/mobile_homepage.html
+https://j4502-ss18.github.io/Primogroup2/home.html
 
-https://j4502-ss17.github.io/BurOakBrewing/home.html
+https://j4502-ss18.github.io/Push-Mobile/
 
-https://j4502-ss17.github.io/reportingonrace/index.html
+https://j4502-ss18.github.io/RJI/index.html
 
-https://j4502-ss17.github.io/MILS/
-
-https://j4502-ss17.github.io/MUJW/
-
+https://j4502-ss18.github.io/NewsyGroup/
 
 Do:
 
