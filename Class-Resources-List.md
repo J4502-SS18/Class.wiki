@@ -229,3 +229,6 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [Should I use a carousel?](http://shouldiuseacarousel.com)
 - [How To Pronounce "Gif"](http://i.imgur.com/Um74r.gif)
 - ["Typography isn't a pressing issue"](http://37.media.tumblr.com/fbb3399aecab1ee9c7216af21d3e2127/tumblr_mp09hhdUyu1rodxovo1_400.gif)
+
+## Resources from panel 
+https://docs.google.com/presentation/d/1MsaVmjH0GS7OZRue0YdvUrmey-gZwXmtZRf6a854kSE/edit#slide=id.p
