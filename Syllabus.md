@@ -56,7 +56,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |13|April 18|Present second drafts.|[Second drafts](https://github.com/j4502-ss18/class/wiki/Assignment-%2313:-Second-Drafts)|
 |14|April 23|Panel of journalists/alums||[Second draft critiques](https://github.com/j4502-ss18/class/wiki/Assignment-%2314:-Second-Draft-Critique)|
 |14|April 25|Data, mapping, new tools from Google news|[Data, mapping assignment](https://github.com/j4502-ss18/class/wiki/Assignment-%2315:-Data-and-Mapping)|
-|15|April 30|TBA||
+|15|April 30|Grid and Flexbox review||
 |15|May 2|Evaluations, workday, wrapups||
 |Final|May 7|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-ss18/class/wiki/Final-Project)|
 
