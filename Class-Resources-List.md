@@ -232,3 +232,4 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 
 ## Resources from panel 
 https://docs.google.com/presentation/d/1MsaVmjH0GS7OZRue0YdvUrmey-gZwXmtZRf6a854kSE/edit#slide=id.p
+- [First Jupyter/Python Notebook](http://www.firstpythonnotebook.org/)
