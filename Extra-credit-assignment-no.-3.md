@@ -4,7 +4,7 @@ I'd like for you to describe (and link to, of course) any sites or specific tuto
 
 tl;dr:
 
-Extra credit. Write about the prompt above on Medium or in a private Gist; send the link to Rob on Slack. Due by 5 p.m. Friday, Dec. 8. Worth 20 points, 2% of your grade.
+Extra credit. Write about the prompt above on Medium or in a private Gist; send the link to Rob on Slack. Due by 5 p.m. Wednesday, May 9. Worth 20 points, 2% of your grade.
 
 Note:
 
