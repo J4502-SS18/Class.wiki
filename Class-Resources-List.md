@@ -16,6 +16,7 @@ Here you'll find a list of class resources that will help you through various as
 - [12 Things Everyone Should Understand about Tech](https://anildash.com/2018/04/07/12-things-everyone-should-understand-about-tech/)
 - [Sarah Parmenter for coders, designers and really anyone with dreams in general.](https://www.youtube.com/watch?v=kf5MF38XgqY&t=)
 - [The Missing Building Blocks of the Web](https://medium.com/@anildash/the-missing-building-blocks-of-the-web-3fa490ae5cbc)
+- [Dear Developer: The Web Isn't About You](https://sonniesedge.co.uk/talks/dear-developer)
 
 ## Designing With Kindness
 - [Inadvertent Algorithmic Cruelty](http://meyerweb.com/eric/thoughts/2014/12/24/inadvertent-algorithmic-cruelty/)
