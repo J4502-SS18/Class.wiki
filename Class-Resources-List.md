@@ -232,5 +232,5 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - ["Typography isn't a pressing issue"](http://37.media.tumblr.com/fbb3399aecab1ee9c7216af21d3e2127/tumblr_mp09hhdUyu1rodxovo1_400.gif)
 
 ## Resources from panel 
-https://docs.google.com/presentation/d/1MsaVmjH0GS7OZRue0YdvUrmey-gZwXmtZRf6a854kSE/edit#slide=id.p
+- [Making Data Approachable for Younger Audiences](https://docs.google.com/presentation/d/1MsaVmjH0GS7OZRue0YdvUrmey-gZwXmtZRf6a854kSE/edit#slide=id.p)
 - [First Jupyter/Python Notebook](http://www.firstpythonnotebook.org/)
