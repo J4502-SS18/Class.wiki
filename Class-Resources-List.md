@@ -197,6 +197,7 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 
 ## Service Workers 
 - [Minimal Viable Service Worker](https://adactio.com/journal/13540)
+- [Service Worker Resources](https://adactio.com/journal/13821)
 
 ## Embedding Youtube and Twitter 
 
