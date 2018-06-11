@@ -155,6 +155,7 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [Pirate Fishing Story](http://www.aljazeera.com/programmes/peopleandpower/2012/01/201212554311540797.html)
 
 ## Design Inspiration
+- [Stuck Kids](https://features.propublica.org/stuck-kids/illinois-dcfs-children-psychiatric-hospitals-beyond-medical-necessity/)
 - [The Merchant Fleet of Late Medieval and Tudor England, 1400–1580](http://www.medievalandtudorships.org)
 - [Color Wheels, Charts and Tables Throughout History](http://publicdomainreview.org/collections/colour-wheels-charts-and-tables-through-history/)
 - [A field guide to the musical leitmotifs of Star Wars](https://www.newyorker.com/culture/culture-desk/a-field-guide-to-the-musical-leitmotifs-of-star-wars)
