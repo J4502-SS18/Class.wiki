@@ -122,6 +122,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Butterick's Practical Typography](http://practicaltypography.com)
 - [Thinking With Type](http://www.thinkingwithtype.com)
 - [Professional Web Typography](https://prowebtype.com)
+- [Font Joy (Font Picker)](http://fontjoy.com)
 - [The Equilateral Triangle of a
 Perfect Paragraph](https://betterwebtype.com/triangle)
 - [Type Connection (A Typography Dating Game)](http://www.typeconnection.com/index.php)
