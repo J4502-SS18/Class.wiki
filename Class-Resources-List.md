@@ -16,6 +16,7 @@ Here you'll find a list of class resources that will help you through various as
 - [12 Things Everyone Should Understand about Tech](https://anildash.com/2018/04/07/12-things-everyone-should-understand-about-tech/)
 - [Sarah Parmenter for coders, designers and really anyone with dreams in general.](https://www.youtube.com/watch?v=kf5MF38XgqY&t=)
 - [The Missing Building Blocks of the Web](https://medium.com/@anildash/the-missing-building-blocks-of-the-web-3fa490ae5cbc)
+- [The Building Blocks of the Indie Web](https://www.youtube.com/watch?v=GZUq1kF4wXk)
 - [Dear Developer: The Web Isn't About You](https://sonniesedge.co.uk/talks/dear-developer)
 
 ## Designing With Kindness
@@ -37,7 +38,6 @@ Here you'll find a list of class resources that will help you through various as
 
 ## Design Philosophy
 
-- [The Building Blocks of the Indie Web](https://www.youtube.com/watch?v=GZUq1kF4wXk)
 - [Style Versus Design](https://web.archive.org/web/20110330203746/http://www.adobe.com/designcenter/dialogbox/stylevsdesign/)
 - [Object-Oriented UX](http://alistapart.com/article/object-oriented-ux)
 - [What the Heck Is Inclusive Design?](https://24ways.org/2016/what-the-heck-is-inclusive-design/)
