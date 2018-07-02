@@ -37,6 +37,7 @@ Here you'll find a list of class resources that will help you through various as
 
 ## Design Philosophy
 
+- [The Building Blocks of the Indie Web](https://www.youtube.com/watch?v=GZUq1kF4wXk)
 - [Style Versus Design](https://web.archive.org/web/20110330203746/http://www.adobe.com/designcenter/dialogbox/stylevsdesign/)
 - [Object-Oriented UX](http://alistapart.com/article/object-oriented-ux)
 - [What the Heck Is Inclusive Design?](https://24ways.org/2016/what-the-heck-is-inclusive-design/)
