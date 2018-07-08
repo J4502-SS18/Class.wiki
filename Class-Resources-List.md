@@ -224,6 +224,7 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 ## Creative Brief Resources:
 - [UI Names](http://uinames.com/)
 - [UI Faces](http://uifaces.com/)
+- [UI Goodies](http://uigoodies.com/index.html)
 
 ## Storyboard Resources
 - [Prototyping: Fake It Till You Make It (Apple)](https://developer.apple.com/videos/play/design/12/)
